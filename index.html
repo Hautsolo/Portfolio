@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solomon Hauter · Test Engineer & Web Developer</title>
+    <meta name="description" content="Solomon Hauter — Test Engineer and full-stack web developer based in Nashville, TN. Building reliable web experiences and practical tools.">
+    <link rel="stylesheet" href="styles.css?v=5">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Custom cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Floating leaves -->
+    <div class="leaves" id="leaves"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" aria-label="Primary navigation">
+        <a href="#top" class="logo" aria-label="Back to top">
+            <svg viewBox="0 0 110 40" xmlns="http://www.w3.org/2000/svg">
+                <text x="0" y="30" font-family="Fraunces, serif" font-size="32" font-weight="900" fill="currentColor" font-style="italic">solo.</text>
+                <circle cx="98" cy="10" r="3" fill="currentColor"/>
+            </svg>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#about">about</a></li>
+            <li><a href="#works">works</a></li>
+            <li><a href="#skills">skills</a></li>
+            <li><a href="#contact" class="nav-cta">contact ↗</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <main id="main-content">
+    <section class="hero" id="top">
+        <div class="hero-decoration top-left">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 10 Q 30 30, 50 50 T 50 90" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="50" cy="10" r="4" fill="currentColor"/>
+                <circle cx="50" cy="90" r="4" fill="currentColor"/>
+            </svg>
+        </div>
+
+        <div class="hero-content">
+            <p class="hero-greeting">
+                <span class="hand-drawn">hello there</span>
+            </p>
+            <h1 class="hero-title">
+                <span class="word">solomon</span>
+                <span class="word italic">hauter</span>
+                <span class="dot">.</span>
+            </h1>
+            <p class="hero-tagline">
+                A <em>test engineer</em> & <em>full-stack developer</em> building
+                <span class="highlight">reliable web experiences</span>
+                with clean code, thoughtful testing, and practical automation.
+            </p>
+
+            <div class="hero-actions" aria-label="Primary actions">
+                <a href="#works" class="hero-button hero-button-primary">
+                    <span>view work</span>
+                    <span aria-hidden="true">↘</span>
+                </a>
+                <a href="mailto:hautersolomon.dev@gmail.com" class="hero-button hero-button-ghost">
+                    <span>contact me</span>
+                    <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+
+            <div class="hero-meta">
+                <div class="meta-item">
+                    <span class="meta-label">based in</span>
+                    <span class="meta-value">Nashville, TN</span>
+                </div>
+                <div class="meta-divider">✦</div>
+                <div class="meta-item">
+                    <span class="meta-label">status</span>
+                    <span class="meta-value status-available">
+                        <span class="pulse-dot"></span>
+                        open to contracts
+                    </span>
+                </div>
+                <div class="meta-divider">✦</div>
+                <div class="meta-item">
+                    <span class="meta-label">currently at</span>
+                    <span class="meta-value">Quanta Computer</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating illustration -->
+        <div class="hero-illustration">
+            <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                <!-- Trees in background -->
+                <path d="M50 250 L70 180 L90 250 Z" fill="#3a5a29" opacity="0.6"/>
+                <path d="M40 250 L60 200 L80 250 Z" fill="#2a3b2d" opacity="0.5"/>
+                <path d="M220 250 L240 170 L260 250 Z" fill="#3a5a29" opacity="0.7"/>
+                <path d="M210 250 L230 190 L250 250 Z" fill="#2a3b2d" opacity="0.5"/>
+                <!-- Moon -->
+                <circle cx="220" cy="80" r="35" fill="#f0e3c7" opacity="0.9"/>
+                <circle cx="210" cy="75" r="30" fill="#1a2f1a"/>
+                <!-- Stars -->
+                <circle cx="80" cy="60" r="2" fill="#f0e3c7"/>
+                <circle cx="120" cy="40" r="1.5" fill="#f0e3c7"/>
+                <circle cx="160" cy="70" r="2" fill="#f0e3c7"/>
+                <circle cx="60" cy="100" r="1" fill="#f0e3c7"/>
+                <!-- Wolf medallion in center -->
+                <circle cx="150" cy="160" r="60" fill="none" stroke="#6a9a8a" stroke-width="3"/>
+                <circle cx="150" cy="160" r="50" fill="none" stroke="#a8d8b9" stroke-width="1" stroke-dasharray="3,3"/>
+                <path d="M150 120 L135 145 L120 138 L130 165 L115 175 L130 185 L120 208 L135 198 L150 220 L165 198 L180 208 L170 185 L185 175 L170 165 L180 138 L165 145 Z" fill="#6a9a8a" stroke="#5a8d7d" stroke-width="1.5"/>
+                <circle cx="150" cy="170" r="8" fill="#1a2f1a"/>
+                <circle cx="143" cy="167" r="2" fill="#f0e3c7"/>
+                <circle cx="157" cy="167" r="2" fill="#f0e3c7"/>
+            </svg>
+        </div>
+
+        <div class="scroll-cue">
+            <span>scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee">
+        <div class="marquee-track">
+            <span>web development</span><span class="marquee-dot">●</span>
+            <span>test engineering</span><span class="marquee-dot">●</span>
+            <span>full-stack apps</span><span class="marquee-dot">●</span>
+            <span>automation tooling</span><span class="marquee-dot">●</span>
+            <span>hardware validation</span><span class="marquee-dot">●</span>
+            <span>infrastructure</span><span class="marquee-dot">●</span>
+            <span>web development</span><span class="marquee-dot">●</span>
+            <span>test engineering</span><span class="marquee-dot">●</span>
+            <span>full-stack apps</span><span class="marquee-dot">●</span>
+            <span>automation tooling</span><span class="marquee-dot">●</span>
+            <span>hardware validation</span><span class="marquee-dot">●</span>
+            <span>infrastructure</span><span class="marquee-dot">●</span>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="section-tag">
+            <span class="tag-line"></span>
+            <span>01 — chronicle</span>
+        </div>
+        <div class="about-grid">
+            <div class="about-text">
+                <h2 class="big-heading">
+                    Hey, I'm <span class="heading-accent">Solomon</span>.<br>
+                    <em>I build</em> things that<br>
+                    <em>work</em>, then <em>break</em><br>
+                    <em>them on purpose.</em>
+                </h2>
+                <p class="prose">
+                    By day, I'm a <span class="prose-highlight">Test Engineer at Quanta Computer</span> —
+                    hunting down hardware defects, automating server validation, and writing
+                    shell scripts that turn manual misery into one-liners.
+                </p>
+                <p class="prose">
+                    By night, I forge <em>full-stack web apps</em> with React, C#/.NET, and
+                    PostgreSQL. CS grad from MTSU, full-stack apprentice from Nashville
+                    Software School. I like clean code, ugly bugs, and finding the
+                    <em>simplest path</em> to a working solution.
+                </p>
+                <a href="#works" class="link-arrow">
+                    <span>see my work</span>
+                    <span class="arrow">→</span>
+                </a>
+            </div>
+            <div class="about-card">
+                <div class="card-sticker">
+                    <span>my stack</span>
+                </div>
+                <ul class="potion-list">
+                    <li>
+                        <span class="potion-name">React / Next.js</span>
+                        <span class="potion-desc">frontend craft</span>
+                    </li>
+                    <li>
+                        <span class="potion-name">C# / .NET</span>
+                        <span class="potion-desc">backend muscle</span>
+                    </li>
+                    <li>
+                        <span class="potion-name">PostgreSQL</span>
+                        <span class="potion-desc">data tomes</span>
+                    </li>
+                    <li>
+                        <span class="potion-name">Bash / Shell</span>
+                        <span class="potion-desc">automation</span>
+                    </li>
+                    <li>
+                        <span class="potion-name">Git / CI/CD</span>
+                        <span class="potion-desc">deploy rituals</span>
+                    </li>
+                </ul>
+                <div class="card-doodle">
+                    <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M30 5 L35 25 L55 25 L40 38 L45 58 L30 47 L15 58 L20 38 L5 25 L25 25 Z" fill="currentColor" opacity="0.3"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORKS -->
+    <section class="works" id="works">
+        <div class="section-tag">
+            <span class="tag-line"></span>
+            <span>02 — selected work</span>
+        </div>
+        <h2 class="works-title">
+            <span class="works-word">recent</span>
+            <span class="works-word italic">projects</span>
+            <svg class="works-arrow" viewBox="0 0 80 40" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 20 Q 30 5, 70 20 M 60 12 L 70 20 L 60 28" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+            </svg>
+        </h2>
+
+        <div class="works-list">
+            <a href="https://centeriq.netlify.app/" target="_blank" rel="noopener" class="work-item featured">
+                <div class="work-number">01</div>
+                <div class="work-info">
+                    <h3 class="work-name">CenterIQ <span class="featured-badge">★ live</span></h3>
+                    <p class="work-blurb">TCG card centering tool for collectors — analyzes card photos and estimates centering grades before sending to professional grading.</p>
+                    <div class="work-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Image Analysis</span>
+                    </div>
+                </div>
+                <div class="work-year">2025</div>
+                <div class="work-arrow">↗</div>
+                <div class="work-preview">
+                    <div class="preview-img" style="background: linear-gradient(135deg, #6a9a8a, #3a5a29);">
+                        <span>↗ centeriq.netlify.app</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://github.com/Hautsolo/HustleHub" target="_blank" rel="noopener" class="work-item">
+                <div class="work-number">02</div>
+                <div class="work-info">
+                    <h3 class="work-name">HustleHub</h3>
+                    <p class="work-blurb">Full-stack freelancer marketplace with profiles, service listings, project inquiries, and a searchable portfolio directory. Custom REST API + ERD-designed schema.</p>
+                    <div class="work-tags">
+                        <span>React</span>
+                        <span>C# / .NET</span>
+                        <span>PostgreSQL</span>
+                        <span>Entity Framework</span>
+                        <span>Bootstrap</span>
+                    </div>
+                </div>
+                <div class="work-year">2024</div>
+                <div class="work-arrow">↗</div>
+                <div class="work-preview">
+                    <div class="preview-img">
+                        <span>👁 view on github</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://getajoke1.netlify.app" target="_blank" rel="noopener" class="work-item">
+                <div class="work-number">03</div>
+                <div class="work-info">
+                    <h3 class="work-name">GetAJoke <span class="featured-badge">★ live</span></h3>
+                    <p class="work-blurb">Live community joke platform with auth, voting, and commenting. Separated front/back architecture with a custom REST API. Actively deployed.</p>
+                    <div class="work-tags">
+                        <span>React</span>
+                        <span>C# / .NET</span>
+                        <span>PostgreSQL</span>
+                        <span>Netlify</span>
+                    </div>
+                </div>
+                <div class="work-year">2024</div>
+                <div class="work-arrow">↗</div>
+                <div class="work-preview">
+                    <div class="preview-img" style="background: linear-gradient(135deg, #d4a574, #6a9a8a);">
+                        <span>↗ getajoke1.netlify.app</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://github.com/Hautsolo" target="_blank" rel="noopener" class="work-item">
+                <div class="work-number">04</div>
+                <div class="work-info">
+                    <h3 class="work-name">More on GitHub</h3>
+                    <p class="work-blurb">Automation scripts, experiments, and side projects live over on my GitHub. Take a peek.</p>
+                    <div class="work-tags">
+                        <span>Bash</span>
+                        <span>Shell</span>
+                        <span>Python</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+                <div class="work-year">ongoing</div>
+                <div class="work-arrow">↗</div>
+                <div class="work-preview">
+                    <div class="preview-img">
+                        <span>↗ @Hautsolo</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills" id="skills">
+        <div class="section-tag">
+            <span class="tag-line"></span>
+            <span>03 — the arsenal</span>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-block">
+                <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 32 32"><path d="M7 25 24 8l1-4-4 1L4 22l3 3Z"/><path d="m10 20 4 4M5 27l3-3"/></svg>
+                </div>
+                <h3>Frontend</h3>
+                <p class="skill-sub">the visible craft</p>
+                <div class="skill-tags">
+                    <span>JavaScript</span>
+                    <span>React</span>
+                    <span>Next.js</span>
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>Bootstrap</span>
+                </div>
+            </div>
+            <div class="skill-block">
+                <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 32 32"><path d="M8 25 23 10l3-6-6 3L5 22l3 3Z"/><path d="m11 19 4 4M5 27l3-3"/></svg>
+                </div>
+                <h3>Backend</h3>
+                <p class="skill-sub">server side power</p>
+                <div class="skill-tags">
+                    <span>C#</span>
+                    <span>.NET</span>
+                    <span>Entity Framework</span>
+                    <span>REST APIs</span>
+                    <span>PostgreSQL</span>
+                    <span>SQL</span>
+                </div>
+            </div>
+            <div class="skill-block">
+                <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 32 32"><path d="M11 4h10M13 4v8L6 24a3 3 0 0 0 3 4h14a3 3 0 0 0 3-4l-7-12V4"/><path d="M9 22h14M12 18h8"/></svg>
+                </div>
+                <h3>Test & QA</h3>
+                <p class="skill-sub">finding what breaks</p>
+                <div class="skill-tags">
+                    <span>Hardware Validation</span>
+                    <span>Root Cause Analysis</span>
+                    <span>BMC / FRU</span>
+                    <span>Firmware</span>
+                    <span>Defect Analysis</span>
+                </div>
+            </div>
+            <div class="skill-block">
+                <div class="skill-icon" aria-hidden="true">
+                    <svg viewBox="0 0 32 32"><path d="m16 3 2.5 8.5L27 14l-8.5 2.5L16 25l-2.5-8.5L5 14l8.5-2.5L16 3Z"/><path d="m25 22 1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3Z"/></svg>
+                </div>
+                <h3>Infra & Tools</h3>
+                <p class="skill-sub">the workshop</p>
+                <div class="skill-tags">
+                    <span>Bash / Shell</span>
+                    <span>Git / GitHub</span>
+                    <span>CI/CD</span>
+                    <span>Virtualization</span>
+                    <span>Agile / Scrum</span>
+                    <span>Blender</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="section-tag">
+            <span class="tag-line"></span>
+            <span>04 — let's talk</span>
+        </div>
+        <div class="contact-content">
+            <h2 class="contact-heading">
+                <em>got a</em> <span class="heading-accent">project</span>?<br>
+                let's <em>build it</em>.
+            </h2>
+            <a href="mailto:hautersolomon.dev@gmail.com" class="contact-email">
+                <span>hautersolomon.dev@gmail.com</span>
+                <svg viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M5 15 Q 30 5, 55 15 M 45 8 L 55 15 L 45 22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+                </svg>
+            </a>
+            <div class="socials">
+                <a href="https://github.com/Hautsolo" target="_blank" rel="noopener">github</a>
+                <span>·</span>
+                <a href="https://linkedin.com/in/hautsolo" target="_blank" rel="noopener">linkedin</a>
+                <span>·</span>
+                <a href="mailto:hautersolomon.dev@gmail.com">email</a>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-marquee">
+            <div class="marquee-track footer-track">
+                <span>let's build something good</span><span class="marquee-dot">🌿</span>
+                <span>nashville, tn</span><span class="marquee-dot">🌿</span>
+                <span>open to opportunities</span><span class="marquee-dot">🌿</span>
+                <span>let's build something good</span><span class="marquee-dot">🌿</span>
+                <span>nashville, tn</span><span class="marquee-dot">🌿</span>
+                <span>open to opportunities</span><span class="marquee-dot">🌿</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Solomon Hauter · crafted with care in Nashville 🌿</p>
+            <p class="footer-quote"><em>"build it. break it. ship it."</em></p>
+        </div>
+    </footer>
+
+    <script src="script.js?v=5"></script>
+</body>
+</html>
